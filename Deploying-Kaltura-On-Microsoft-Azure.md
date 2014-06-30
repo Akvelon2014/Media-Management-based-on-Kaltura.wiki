@@ -5,19 +5,25 @@ User Manual
 This manual describes the process for deploying Kaltura Server on Microsoft Azure.
 
 ## Uploading an Image from VM Depot
-Upload image from VM Depot into your Azure Subscription. Go to [Azure Platform Management Portal](https://manage.windowsazure.com) and select “Virtual Machines”. Switch on “IMAGES” tab. Click on “Browse VM Depot” at the bottom of the page.
+Upload image from VM Depot into your Azure Subscription. Go to [Azure Platform Management Portal](https://manage.windowsazure.com) and select "Virtual Machines". Switch on "IMAGES" tab. Click on "Browse VM Depot" at the bottom of the page.
+
 ![](DeployingKalturaOnMicrosoftAzure/BrowseVMDepot.png)
-Choose “Media Management based on Kaltura” image and click next. Than specify storage subscription to store the image.
+
+Choose "Media Management based on Kaltura" image and click next. Than specify storage subscription to store the image.
 It takes some time to upload image to your storage. 
 
 ## Create a VM Instance
-Select “Virtual Machines” item and click “NEW” button. In opened window select COMPUTE>VIRTUAL MACHINE>FROM GALLERY.
+Select "Virtual Machines" item and click "NEW" button. In opened window select COMPUTE>VIRTUAL MACHINE>FROM GALLERY.
+
 ![](DeployingKalturaOnMicrosoftAzure/CreateVM.png)
-In “MY IMAGES” section select previously uploaded image and click “Next” button. Input name of new VM and select size. For ideal performance, “A3 (4 cores, 7 GB memory)” is recommended.
+
+In "MY IMAGES" section select previously uploaded image and click "Next" button. Input name of new VM and select size. For ideal performance, "A3 (4 cores, 7 GB memory)" is recommended.
+
 ![](DeployingKalturaOnMicrosoftAzure/VMConfiguration.png)
-Provide a password or upload SSH key for access to your VM. Click “Next”.
-Within the next screen, add endpoint “HTTP” or “HTTPS” (depending on the mode of your server) and click “Next”. 
-On the final screen, click “Complete”.
+
+Provide a password or upload SSH key for access to your VM. Click "Next".
+Within the next screen, add endpoint "HTTP" or "HTTPS" (depending on the mode of your server) and click "Next". 
+On the final screen, click "Complete".
 
 ## Running the Kaltura Server Installation
 Once you have created a VM install of Kaltura Server, you will need to perform the following steps:
