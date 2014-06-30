@@ -1,5 +1,4 @@
-# Deploying Kaltura on Microsoft Azure
-User Manual
+# User Manual
 
 ## Preface
 This manual describes the process for deploying Kaltura Server on Microsoft Azure.
