@@ -21,7 +21,9 @@ In "MY IMAGES" section select previously uploaded image and click "Next" button.
 ![](DeployingKalturaOnMicrosoftAzure/VMConfiguration.png)
 
 Provide a password or upload SSH key for access to your VM. Click "Next".
-Within the next screen, add endpoint "HTTP" or "HTTPS" (depending on the mode of your server) and click "Next". 
+Within the next screen, add endpoint "HTTP" or "HTTPS" (depending on the mode of your server). Add custom RTMP endpoint (1935) in case you want to use recording from web camera feature. 
+![](DeployingKalturaOnMicrosoftAzure/Endpoints.png)
+Click "Next".
 On the final screen, click "Complete".
 
 ## Running the Kaltura Server Installation
@@ -53,6 +55,8 @@ Default root user has no password. Press Enter.
 This question will appear if the password is empty and the database is located on the localhost. Input `y` if you want change password (recommended). 
 9. **Would you like to create a new Kaltura database or use an existing one?**
 Input `y` if you want to create a new Kaltura database.
+10. **Would you like to install Red5 on this machine? Server needs it for web camera recording support. (Y/n)**
+Input "y" in case you want use record from web camera feature or "n" otherwise.
 10. **Sphinx host**
 Press Enter for default.
 11. **Work mode - enter http/https**
